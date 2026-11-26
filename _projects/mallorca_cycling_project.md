@@ -174,7 +174,7 @@ and sips. This place wasn’t just a shelter from the rain; it was a delightful 
 ### Encounters with Cycling Legends
 
 Adding to Velovie's charm is its reputation as a stopover for some of the sport’s greats, including members from the 
-renowned <a href='https://ineosgrenadier.com/en/ca/explore/ineos-grenadier-partners/ineos-grenadiers'>Ineos Grenadier</a> 
+renowned <a href='https://www.ineos.com/sports/cycling/'>Ineos Grenadier</a>
 team. Knowing that the very same space was frequented by iconic cyclists added a layer of awe and respect to the ambiance.
 
 ### Planning the Ride to Sa Calobra
